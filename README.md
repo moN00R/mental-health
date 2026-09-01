@@ -198,7 +198,7 @@ This narrowed the training–test accuracy gap from **~16.5% → 3.3%**, confirm
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/mental-health-tech.git
+git clone https://github.com/moN00R/mental-health.git
 cd mental-health-tech
 
 # 2. Create and activate a virtual environment (recommended)
@@ -246,5 +246,5 @@ The three most actionable takeaways for HR and Occupational Health teams:
 
 ## Contact
 
-**Abdullah Nakhal**
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**Mohamad Noor Al-Hasan**
+[LinkedIn](https://www.linkedin.com/in/noor-alhasan-17baaa245/) · [GitHub](https://github.com/moN00R/)
